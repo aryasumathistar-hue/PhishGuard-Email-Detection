@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local datasets and generated outputs
+/data/raw/
+/data/processed/
+/src/phishing_dataset.csv
+/src/phishing_model.joblib
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
