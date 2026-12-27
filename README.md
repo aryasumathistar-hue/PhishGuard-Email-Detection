@@ -119,7 +119,7 @@ The model probability is included separately in the analysis result.
 ## Project layout
 
 ```text
-Phishing-Email-Detection-System/
+PhishGuard-Email-Detection/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
@@ -139,8 +139,9 @@ Phishing-Email-Detection-System/
 ```
 
 The trained model and both datasets are intentionally absent from the
-published file list. A newly cloned copy cannot run the app or tests until
-the required model artifact is prepared locally.
+published file list. A newly cloned copy cannot run the app, tests, or
+evaluation scripts until you obtain an authorized dataset and train the
+required model artifact locally. The README setup steps describe this process.
 
 The screenshot in `evidence/` shows an earlier interface and is not a current
 UI result; refresh it before using it as evidence of the current application.
